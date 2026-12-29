@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "kind": "player",
+  "description": "Rolls every note as it arrives: a chance to sound at all, then a random step of 0, up or down by the set intervals and a random octave within range.",
+  "sdk": "1.28"
+}

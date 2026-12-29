@@ -1,0 +1,23 @@
+# Generated output stays outside the machine repository.
+local/
+build/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+*.o
+*.exe
+*.wasm
+*.ldr
+*.tfw
+.DS_Store
+._*
+*.emmc
+*.snap
+*.img
+*.elf
+*.bin
+/content/
+/firmware/
+/storage/
+/code-cache/
