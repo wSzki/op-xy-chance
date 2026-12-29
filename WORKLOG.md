@@ -1,5 +1,9 @@
 # Worklog
 
+## 2026-12-30
+
+Pointed the tested SDK reference at `wSzki/open-xy@d519cf44`. The machine keeps its SDK 1.28 contract and standard player interface; sound and display are unchanged.
+
 ## 2026-12-29
 
 Prepared the first public source snapshot of Chance.

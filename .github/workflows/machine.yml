@@ -9,8 +9,8 @@ on:
 permissions:
   contents: read
 env:
-  OPEN_XY_REPOSITORY: etcetc000/open-xy
-  OPEN_XY_REF: 894de11696b5627fdbc2706f084e352c380a0108
+  OPEN_XY_REPOSITORY: wSzki/open-xy
+  OPEN_XY_REF: d519cf44b4c3c67a5bf5ed19e3bca1bd1ff202f7
 jobs:
   machine:
     runs-on: ubuntu-latest

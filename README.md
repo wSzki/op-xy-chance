@@ -2,7 +2,7 @@
 
 ![Chance in emu-xy: the press stamps each carton with its octave shift before the belts sort it by pitch.](assets/chance.png)
 
-Chance is a note player for the OP-XY, built with [Open-XY](https://github.com/etcetc000/open-xy). It sits before the instrument on a track. Each time you play a note or a sequence repeats, Chance decides whether the note sounds and how far it moves. Each note in a chord gets its own roll.
+Chance is a note player for the OP-XY, built with [Open-XY](https://github.com/wSzki/open-xy/tree/d519cf44b4c3c67a5bf5ed19e3bca1bd1ff202f7). It sits before the instrument on a track. Each time you play a note or a sequence repeats, Chance decides whether the note sounds and how far it moves. Each note in a chord gets its own roll.
 
 ## Try it
 
@@ -31,14 +31,14 @@ The conveyor speeds up on dense patterns. Once a carton appears, it completes it
 
 This repository contains the player, the display artwork and the tests. It contains no firmware. We tested Chance on the host and in [emu-xy](https://github.com/bagofwaffles/emu-xy). **Physical OP-XY hardware remains untested.**
 
-With the [Open-XY prerequisites](https://github.com/etcetc000/open-xy/tree/894de11696b5627fdbc2706f084e352c380a0108#readme) installed, run these commands from this repository:
+With the [Open-XY prerequisites](https://github.com/wSzki/open-xy/tree/d519cf44b4c3c67a5bf5ed19e3bca1bd1ff202f7#readme) installed, run these commands from this repository:
 
 ```sh
-git clone https://github.com/etcetc000/open-xy.git ../open-xy
-git -C ../open-xy checkout 894de11696b5627fdbc2706f084e352c380a0108
+git clone https://github.com/wSzki/open-xy.git ../open-xy
+git -C ../open-xy checkout d519cf44b4c3c67a5bf5ed19e3bca1bd1ff202f7
 python3 ../open-xy/sdk.py test --machine .
 ```
 
-For a firmware build, follow the [Open-XY build guide](https://github.com/etcetc000/open-xy/blob/894de11696b5627fdbc2706f084e352c380a0108/docs/build.md) with your own firmware and layout. The machine ID is `chance`.
+For a firmware build, follow the [Open-XY build guide](https://github.com/wSzki/open-xy/blob/d519cf44b4c3c67a5bf5ed19e3bca1bd1ff202f7/docs/build.md) with your own firmware and layout. The machine ID is `chance`.
 
 [MIT license](LICENSE)
