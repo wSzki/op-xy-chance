@@ -38,7 +38,7 @@ jobs:
       - name: The machine's own host test with plain g++
         run: |
           mkdir -p build
-          g++ -std=c++11 -O2 -Wall -Werror \
+          g++ -std=c++17 -O2 -Wall -Werror \
             -I open-xy/sdk/include -I machine \
             -o build/chance-tests machine/tests/chance.cpp
           ./build/chance-tests
