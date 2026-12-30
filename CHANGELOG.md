@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.0 — 2026-12-31
+
+Released Chance as v1.0.0. The build pin is now stock Open-XY main at `etcetc000/open-xy@c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd` (1.47). No feature changes; physical OP-XY hardware remains untested.
+
 ## First source snapshot
 
 - Chance, an Open-XY note player (`chance`), written against SDK 1.28.

@@ -1,5 +1,9 @@
 # Worklog
 
+## 2026-12-31
+
+Released Chance as v1.0.0 and moved the build pin to stock Open-XY main at `etcetc000/open-xy@c588cf0f` (1.47). The README test and firmware-build commands use that checkout. No feature changes; physical OP-XY hardware remains untested.
+
 ## 2026-12-30
 
 Pointed the tested SDK reference at `wSzki/open-xy@d519cf44`. The machine keeps its SDK 1.28 contract and standard player interface; sound and display are unchanged.
