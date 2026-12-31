@@ -2,7 +2,9 @@
 
 ## v1.0.0 — 2026-12-31
 
-Released Chance as v1.0.0. The build pin is now stock Open-XY main at `etcetc000/open-xy@c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd` (1.47). No feature changes; physical OP-XY hardware remains untested.
+Released Chance as v1.0.0. The build pin is now stock Open-XY main at `etcetc000/open-xy@c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd` (1.47). No feature changes.
+
+The owner confirmed that Chance works on a physical OP-XY.
 
 ## First source snapshot
 
@@ -13,8 +15,7 @@ Released Chance as v1.0.0. The build pin is now stock Open-XY main at `etcetc000
 - The factory shows the octave shift on each carton and routes it by final pitch.
 - Fixed a display bug on dense loops. New notes no longer erase moving cartons.
 
-### Not yet verified
+### Verification at the first snapshot
 
-- Verification so far is limited to host tests and the emulator. Chance has not been tested on physical OP-XY hardware.
-- Device controls, audio output, display behavior, save/load, and long-running sequencer use remain unverified on hardware.
-- Availability in the Open-XY builder catalog has not been verified.
+- Test results covered the host and emulator only.
+- Open-XY builder catalog availability was not verified at that time.

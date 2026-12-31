@@ -29,7 +29,7 @@ The conveyor speeds up on dense patterns. Once a carton appears, it completes it
 
 ## Build and test
 
-This repository contains the player, the display artwork and the tests. It contains no firmware. We tested Chance on the host and in [emu-xy](https://github.com/bagofwaffles/emu-xy). **Physical OP-XY hardware remains untested.**
+This repository contains the player, the display artwork and the tests. It contains no firmware. We tested Chance on the host, in [emu-xy](https://github.com/bagofwaffles/emu-xy) and on a physical OP-XY.
 
 The build pin is stock Open-XY main at [`etcetc000/open-xy@c588cf0f`](https://github.com/etcetc000/open-xy/tree/c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd). With the [Open-XY prerequisites](https://github.com/etcetc000/open-xy/tree/c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd#readme) installed, clone that pin and run the host tests from this repository:
 

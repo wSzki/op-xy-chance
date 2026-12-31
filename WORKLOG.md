@@ -2,7 +2,9 @@
 
 ## 2026-12-31
 
-Released Chance as v1.0.0 and moved the build pin to stock Open-XY main at `etcetc000/open-xy@c588cf0f` (1.47). The README test and firmware-build commands use that checkout. No feature changes; physical OP-XY hardware remains untested.
+Released Chance as v1.0.0 and moved the build pin to stock Open-XY main at `etcetc000/open-xy@c588cf0f` (1.47). The README test and firmware-build commands use that checkout. No feature changes.
+
+The owner confirmed that Chance works on a physical OP-XY.
 
 ## 2026-12-30
 
@@ -15,4 +17,4 @@ Prepared the first public source snapshot of Chance.
 - Separated the last 16 note decisions from the ten cartons that can travel at once. The belt speeds up when notes queue.
 - Host tests tracked all 256 arrivals over 16 bars at both 120 and 180 BPM.
 - In emu-xy, a full 16-step pattern at 120 BPM produced 96 attacks and 96 arrivals over six bars.
-- Physical OP-XY hardware remains untested.
+- The first snapshot’s test results covered the host and emulator only.
