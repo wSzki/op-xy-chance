@@ -2,9 +2,9 @@
 
 ## 2026-12-31
 
-Released Chance as v1.0.0 and moved the build pin to stock Open-XY main at `etcetc000/open-xy@c588cf0f` (1.47). The README test and firmware-build commands use that checkout. No feature changes.
+Released Chance as v1.0.1. This is a documentation-only patch with no player or display changes. The owner confirmed that Chance works on a physical OP-XY.
 
-The owner confirmed that Chance works on a physical OP-XY.
+Released Chance as v1.0.0 and moved the build pin to stock Open-XY main at `etcetc000/open-xy@c588cf0f` (1.47). The README test and firmware-build commands use that checkout. No feature changes.
 
 ## 2026-12-30
 
