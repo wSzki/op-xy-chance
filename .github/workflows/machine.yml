@@ -10,7 +10,7 @@ permissions:
   contents: read
 env:
   OPEN_XY_REPOSITORY: etcetc000/open-xy
-  OPEN_XY_REF: c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd
+  OPEN_XY_REF: b5128e8345015b9403409c74d2222729d599264a
 jobs:
   machine:
     runs-on: ubuntu-latest

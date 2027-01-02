@@ -2,7 +2,7 @@
 
 ![Chance in emu-xy: the press stamps each carton with its octave shift before the belts sort it by pitch.](assets/chance.png)
 
-Chance is a note player for the OP-XY, built with [Open-XY](https://github.com/etcetc000/open-xy/tree/c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd). It sits before the instrument on a track. Each time you play a note or a sequence repeats, Chance decides whether the note sounds and how far it moves. Each note in a chord gets its own roll.
+Chance is a note player for the OP-XY, built with [Open-XY](https://github.com/etcetc000/open-xy/tree/b5128e8345015b9403409c74d2222729d599264a). It sits before the instrument on a track. Each time you play a note or a sequence repeats, Chance decides whether the note sounds and how far it moves. Each note in a chord gets its own roll.
 
 ## Try it
 
@@ -31,15 +31,15 @@ The conveyor speeds up on dense patterns. Once a carton appears, it completes it
 
 This repository contains the player, the display artwork and the tests. It contains no firmware. We tested Chance on the host, in [emu-xy](https://github.com/bagofwaffles/emu-xy) and on a physical OP-XY.
 
-The build pin is stock Open-XY main at [`etcetc000/open-xy@c588cf0f`](https://github.com/etcetc000/open-xy/tree/c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd). With the [Open-XY prerequisites](https://github.com/etcetc000/open-xy/tree/c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd#readme) installed, clone that pin and run the host tests from this repository:
+The build pins Open-XY `staging` at [`etcetc000/open-xy@b5128e83`](https://github.com/etcetc000/open-xy/tree/b5128e8345015b9403409c74d2222729d599264a). With the [Open-XY prerequisites](https://github.com/etcetc000/open-xy/tree/b5128e8345015b9403409c74d2222729d599264a#readme) installed, check out that revision and run the host tests from this repository:
 
 ```sh
 git clone https://github.com/etcetc000/open-xy.git ../open-xy
-git -C ../open-xy checkout c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd
+git -C ../open-xy checkout b5128e8345015b9403409c74d2222729d599264a
 python3 ../open-xy/sdk.py test --machine .
 ```
 
-For a firmware build, fetch the pinned toolchain, then build with your own stock OS 1.2.1. Follow the [Open-XY build guide](https://github.com/etcetc000/open-xy/blob/c588cf0f2c00bd9d5f291b2de7b89b4eaa19eecd/docs/build.md) for layout preservation and installation.
+For a firmware build, fetch the pinned toolchain, then build with your own stock OS 1.2.1. Follow the [Open-XY build guide](https://github.com/etcetc000/open-xy/blob/b5128e8345015b9403409c74d2222729d599264a/docs/build.md) for layout preservation and installation.
 
 ```sh
 python3 ../open-xy/sdk.py toolchain fetch
